@@ -1,0 +1,160 @@
+.navbar{
+  background-color: #2b2b2b;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  text-align: center;
+}
+.list1{
+  display: flex;
+  color: whitesmoke;
+  justify-content: space-evenly;
+  font-size: larger;
+  padding: 14px 30px;
+  align-items: center;
+  gap: 20px;
+}
+.list2{   display: flex;
+  color: whitesmoke;
+  justify-content: space-evenly;
+  font-size: larger;
+  padding: 14px 30px;
+  align-items: center;
+  gap: 20px;
+
+}
+.list1 a{
+    color: white;
+}
+.list2 a{
+    color: white;
+}
+.searchbox{
+   background: white;
+   width: 100%;
+   border-radius: 12px;
+   padding: 22px;
+}
+.domainsearch {
+    display: flex;
+    width: 100%;
+    max-width: 720px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+   
+}
+.domainsearch input{
+  flex-direction: 1;
+  padding: 22px 20px;
+  font-size: 180x;
+}
+.domain-search input::placeholder {
+    color: #888;
+    font-size: 50px;
+}
+.herotext{
+  flex-direction: column;
+  justify-content: center;
+  gap: 40px;
+  text-align: center;
+}
+.image-box {
+    position: relative;
+}
+
+.image-box img {
+    width: 100%;
+}
+
+
+.text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+}
+.trust-line {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    color: #333;
+    background: #f7f7f7;
+    padding: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.rating-text {
+    font-weight: bold;
+}
+
+.stars {
+    color: #00b67a;   /* Trustpilot green */
+    font-size: 16px;
+}
+
+.score {
+    color: #555;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: bold;
+    color: #00b67a;
+}
+.container{
+  max-width: 900px;
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+}
+h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+.tabs{
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+
+}
+
+.box1 {
+     width: 800px;  height: 500px; background-color: bisque; border-radius: 20px; margin: 40px 40px;
+}
+.box2 {
+     width: 800px;  height: 200px; background-color: bisque; border-radius: 20px; margin-right: 50px;
+}
+.box3 {
+     width: 800px;  height: 200px; background-color: bisque; border-radius: 20px; margin-right: 50px;
+}
+.mother-box {
+    display: flex; justify-content: space-between;
+}
+.amount{
+     font-size: 72px; font-weight: 800; font-family: Arial, Helvetica, sans-serif; margin-bottom: 10px;
+}
+.description{
+     font-size: 18px; max-width: 400px; line line-height: 1.4; 
+}
+.amount2{ font-size: 42px; font-weight: 400; font-family: Arial, Helvetica, sans-serif; margin-bottom: 10px;
+
+}
+.description2{ font-size: 18px; max-width: 400px; line line-height: 1.2; 
+
+}
+.amount3{  font-size: 42px; font-weight: 400; font-family: Arial, Helvetica, sans-serif; margin-bottom: 10px;
+
+}
+.description3{ font-size: 18px; max-width: 400px; line line-height: 1.2; 
+
+}
+.motherbox2{
+  display: inline-block; justify-content: space-between;
+}
+ 
